@@ -10,7 +10,7 @@ For now the Simple Timer is done and ready to share. So enjoy!
 
 Instillation:
 
-1. Download the [latest release](https://github.com/Lethann/StreamTimerApp/blob/master/StreamTimerAppV1.zip) and extract the files to a selected location on your computer.
+1. Download the [latest release](https://github.com/Lethann/StreamTimerApp/releases) and extract the files to a selected location on your computer.
 2. Run the StreamTimerApp.exe file
 NOTE: I'm looking to get an actual installer made.
 
